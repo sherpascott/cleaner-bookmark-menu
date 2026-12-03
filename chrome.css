@@ -1,7 +1,9 @@
 #BMB_viewBookmarksSidebar,
 #BMB_searchBookmarks,
 #BMB_bookmarksShowAllTop,
-#BMB_bookmarksShowAll {
+#BMB_bookmarksShowAll,
+#BMB_bookmarksToolbar, 
+#BMB_bookmarksOther {
   display: none !important;
 }
 
